@@ -1,3 +1,3 @@
 - [Home](Home)
-- Commands
-  - label
+- [Command](command)
+  - [label](label)
