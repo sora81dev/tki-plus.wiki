@@ -1,4 +1,4 @@
-# Commands - Label
+# Command - Label
 
 Previously, Tkinter required more than two lines of code to place a text label. We are reforming that.
 
