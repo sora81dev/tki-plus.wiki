@@ -2,13 +2,15 @@
 
 Previously, Tkinter required more than two lines of code to place a text label. We are reforming that.
 
-## Simplest Code
+## The Simplest Code
 ``` Python
 import tki
 import tkinter as tk
 
 root = tk.Tk()
 tki.label(f=root, t_s="10", t="Test")
+
+tk.mainloop()
 ```
 
 ## Inputs:
