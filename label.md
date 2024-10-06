@@ -10,7 +10,7 @@ import tkinter as tk
 root = tk.Tk()
 tki.label(f=root, t_s="10", t="Test")
 
-tk.mainloop()
+root.mainloop()
 ```
 
 ## Inputs:
